@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مخطّط مسار المسيّرة الواعي بالتضاريس والخلوص | Drone Terrain Route &amp; Clearance Planner — المبرمج مرتضى</title>
-<meta name="description" content="Real drone terrain-aware route planner: live Copernicus DEM elevations along your route, clearance profile, climb, energy and Go/No-Go verdict. By Programmer Mortada.">
+<title>مخطّط مسار المسيّرة الواعي بالتضاريس والخلوص | Drone Terrain Route &amp; Clearance Planner — المطور مرتضى</title>
+<meta name="description" content="Real drone terrain-aware route planner: live Copernicus DEM elevations along your route, clearance profile, climb, energy and Go/No-Go verdict. By Developer Mortada.">
 <style>
 :root{--bg:#070b16;--panel:rgba(255,255,255,.055);--panel2:rgba(255,255,255,.09);--line:rgba(255,255,255,.14);--txt:#eef3ff;--mut:#9fb0d0;--acc:#22d3ee;--acc2:#a78bfa;--ok:#34d399;--warn:#fbbf24;--bad:#f87171;--red:#ef4444}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -114,7 +114,7 @@ footer a{text-decoration:none}
   <div>
     <h1 data-ar="مخطّط مسار المسيّرة الواعي بالتضاريس والخلوص" data-en="Drone Terrain Route &amp; Clearance Planner">مخطّط مسار المسيّرة الواعي بالتضاريس والخلوص</h1>
     <p class="sub"><span data-ar="أدخل نقاط مسارك الحقيقية، فيجلب المشروع ارتفاعات الأرض الفعلية من نموذج Copernicus DEM عبر Open-Meteo على طول كل رجل، ويحسب ملف الخلوص والصعود والطاقة وحكم Go / No-Go — لا محاكاة ولا أرقام مخترعة." data-en="Enter your real waypoints and the planner fetches actual ground elevations from the Copernicus DEM via Open-Meteo along every leg, then computes the clearance profile, climb, energy and a Go / No-Go verdict — no simulation, no invented numbers.">أدخل نقاط مسارك الحقيقية، فيجلب المشروع ارتفاعات الأرض الفعلية من نموذج Copernicus DEM عبر Open-Meteo على طول كل رجل، ويحسب ملف الخلوص والصعود والطاقة وحكم Go / No-Go — لا محاكاة ولا أرقام مخترعة.</span>
-    <br><span class="credit" data-ar="المبرمج مرتضى" data-en="Programmer Mortada">المبرمج مرتضى</span> · <span data-ar="هندسة طائرات مسيّرة" data-en="Drone Engineering">هندسة طائرات مسيّرة</span></p>
+    <br><span class="credit" data-ar="المطور مرتضى" data-en="Developer Mortada">المطور مرتضى</span> · <span data-ar="هندسة طائرات مسيّرة" data-en="Drone Engineering">هندسة طائرات مسيّرة</span></p>
   </div>
   <div class="heroBtns">
     <button class="btn" id="langBtn" type="button">English</button>
@@ -201,13 +201,13 @@ footer a{text-decoration:none}
 </section>
 
 <footer>
-  <div><strong data-ar="المبرمج مرتضى" data-en="Programmer Mortada">المبرمج مرتضى</strong> · <span data-ar="هندسة طائرات مسيّرة — مشروع حقيقي من برنامج 10 مشاريع يومياً" data-en="Drone Engineering — a real project from the 10-projects-a-day program">هندسة طائرات مسيّرة — مشروع حقيقي من برنامج 10 مشاريع يومياً</span></div>
+  <div><strong data-ar="المطور مرتضى" data-en="Developer Mortada">المطور مرتضى</strong> · <span data-ar="هندسة طائرات مسيّرة — مشروع حقيقي من برنامج 10 مشاريع يومياً" data-en="Drone Engineering — a real project from the 10-projects-a-day program">هندسة طائرات مسيّرة — مشروع حقيقي من برنامج 10 مشاريع يومياً</span></div>
   <div><span data-ar="للتواصل:" data-en="Contact:">للتواصل:</span>
     <a href="https://instagram.com/hd34" target="_blank" rel="noopener">Instagram @hd34</a> ·
     <a href="tel:+17633422732">+17633422732</a> ·
     <a href="tel:+447576061496">+447576061496</a>
   </div>
-  <div><a href="https://murtaza-omr.github.io/" target="_blank" rel="noopener" data-ar="منصة المبرمج مرتضى" data-en="Mortada Platform">منصة المبرمج مرتضى</a></div>
+  <div><a href="https://murtaza-omr.github.io/" target="_blank" rel="noopener" data-ar="منصة المطور مرتضى" data-en="Mortada Platform">منصة المطور مرتضى</a></div>
 </footer>
 </div>
 
@@ -555,7 +555,7 @@ $("expCsv").onclick=()=>{if(!needState())return;
   $("expMsg").textContent=T("✅ صُدّرت عيّنات CSV.","✅ Samples CSV exported.");logEv("صُدّرت عيّنات CSV.","Samples CSV exported.");};
 $("expJson").onclick=()=>{if(!needState())return;
   download("drone-terrain-route-summary.json",JSON.stringify({project:"Drone Terrain Route & Clearance Planner",
-    by:"Programmer Mortada / المبرمج مرتضى",source:state.source==="live"?"Open-Meteo Elevation API (Copernicus DEM GLO-90)":"manual waypoint elevations",
+    by:"Developer Mortada / المطور مرتضى",source:state.source==="live"?"Open-Meteo Elevation API (Copernicus DEM GLO-90)":"manual waypoint elevations",
     settings:state.st,summary:state.sum,verdict:state.verdict,
     waypoints:state.wps.map(w=>({name:w.name,lat:w.lat,lon:w.lon})),
     assumptions:["Clearance is sampled at points only, not between them","Energy = entered power x horizontal time; excludes wind, climb, takeoff/landing","DEM is a 90 m surface model; thin towers/power lines/new buildings may be missed","Not an airspace or legal clearance"],
@@ -566,7 +566,7 @@ $("expGpx").onclick=()=>{if(!needState())return;
   const sam=state.samples.filter(s=>s.wpName&&s.flightMSL!=null);
   const dropped=state.samples.filter(s=>s.wpName&&s.flightMSL==null).length;
   const cleanName=n=>esc(String(n).replace(/[\u0000-\u001f\u007f]/g," "));
-  const gpx=`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Drone Terrain Route Planner - Programmer Mortada" xmlns="http://www.topografix.com/GPX/1/1">\n`+
+  const gpx=`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Drone Terrain Route Planner - Developer Mortada" xmlns="http://www.topografix.com/GPX/1/1">\n`+
     sam.map(s=>`  <wpt lat="${s.lat.toFixed(6)}" lon="${s.lon.toFixed(6)}"><ele>${s.flightMSL.toFixed(1)}</ele><name>${cleanName(s.wpName)}</name></wpt>`).join("\n")+
     `\n</gpx>\n`;
   download("drone-terrain-route.gpx",gpx,"application/gpx+xml");
@@ -625,8 +625,8 @@ function applyLang(){
   $("sabPanel").setAttribute("aria-label",T("مساعد صابونة AI","Sabouna AI assistant"));
   $("sabClose").setAttribute("aria-label",T("إغلاق","close"));
   $("wpInput").setAttribute("aria-label",T("نقاط المسار","Route waypoints"));
-  document.title=T("مخطّط مسار المسيّرة الواعي بالتضاريس والخلوص | Drone Terrain Route & Clearance Planner — المبرمج مرتضى",
-                   "Drone Terrain Route & Clearance Planner | مخطّط مسار المسيّرة الواعي بالتضاريس — Programmer Mortada");
+  document.title=T("مخطّط مسار المسيّرة الواعي بالتضاريس والخلوص | Drone Terrain Route & Clearance Planner — المطور مرتضى",
+                   "Drone Terrain Route & Clearance Planner | مخطّط مسار المسيّرة الواعي بالتضاريس — Developer Mortada");
   if(wpMsgPair)$("wpMsg").textContent=T(wpMsgPair[0],wpMsgPair[1]);
   renderLog();renderChips();render();
 }
@@ -650,14 +650,14 @@ function renderChips(){
 function sabLocal(q){
   const s=q.toLowerCase();
   if(/من صنعك|من صانعك|من طورك|من مطورك|who made you|who developed|who created you/.test(s))
-    return T("أنا صابونة AI، وصانعي ومطوّري هو المبرمج مرتضى.","I am Sabouna AI, and my maker and developer is Programmer Mortada.");
+    return T("أنا صابونة AI، وصانعي ومطوّري هو المطور مرتضى.","I am Sabouna AI, and my maker and developer is Developer Mortada.");
   if(/اسمك|your name/.test(s))return T("اسمي صابونة AI 🔴","My name is Sabouna AI 🔴");
   if(/تواصل|contact|انستغرام|instagram|هاتف|phone/.test(s))
-    return T("تواصل المبرمج مرتضى: إنستغرام @hd34، وهاتف +17633422732 و+447576061496 — موجودة أيضاً في تذييل الصفحة.",
-             "Contact Programmer Mortada: Instagram @hd34, phones +17633422732 and +447576061496 — also in the page footer.");
+    return T("تواصل المطور مرتضى: إنستغرام @hd34، وهاتف +17633422732 و+447576061496 — موجودة أيضاً في تذييل الصفحة.",
+             "Contact Developer Mortada: Instagram @hd34, phones +17633422732 and +447576061496 — also in the page footer.");
   if(/ما هذا|what is this|المشروع|project/.test(s)&&!/خلوص|clearance|بطارية|battery/.test(s))
-    return T("أنا صابونة AI. هذا مخطّط مسار المسيّرة الواعي بالتضاريس من المبرمج مرتضى: تدخل نقاط مسارك الحقيقية فيجلب ارتفاعات الأرض الفعلية من نموذج Copernicus DEM عبر Open-Meteo على طول كل رجل، ويحسب ملف الخلوص والصعود والطاقة وحكم Go/No-Go.",
-             "I am Sabouna AI. This is the Drone Terrain Route & Clearance Planner by Programmer Mortada: enter your real waypoints and it fetches actual ground elevations from the Copernicus DEM via Open-Meteo along every leg, then computes the clearance profile, climb, energy and a Go/No-Go verdict.");
+    return T("أنا صابونة AI. هذا مخطّط مسار المسيّرة الواعي بالتضاريس من المطور مرتضى: تدخل نقاط مسارك الحقيقية فيجلب ارتفاعات الأرض الفعلية من نموذج Copernicus DEM عبر Open-Meteo على طول كل رجل، ويحسب ملف الخلوص والصعود والطاقة وحكم Go/No-Go.",
+             "I am Sabouna AI. This is the Drone Terrain Route & Clearance Planner by Developer Mortada: enter your real waypoints and it fetches actual ground elevations from the Copernicus DEM via Open-Meteo along every leg, then computes the clearance profile, climb, energy and a Go/No-Go verdict.");
   if(/agl|msl|الفرق/.test(s))
     return T("AGL هو الارتفاع فوق الأرض تحتك مباشرة، وMSL هو الارتفاع فوق سطح البحر. بوضع تتبّع التضاريس يبقى AGL ثابتاً فيصعد خط الطيران مع التلال، وبوضع MSL الثابت يبقى خط الطيران مستوياً فينقص الخلوص فوق المرتفعات وقد يصطدم بها.",
              "AGL is height above the ground directly below you; MSL is height above sea level. Terrain-following keeps AGL constant so the flight line climbs with hills; constant MSL keeps the line level, so clearance shrinks over high ground and can collide with it.");
